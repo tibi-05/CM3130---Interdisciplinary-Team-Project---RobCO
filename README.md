@@ -36,6 +36,7 @@ Already have Node.js? Version 22.12 or newer is fine.
 ### On Windows
 
 Open the unzipped folder and **double-click `start.bat`** (it may show as just `start`).
+If you only see another folder with the same name, open that one first.
 
 > If a blue box says **"Windows protected your PC"**, click **More info**, then **Run anyway**.
 > This appears for any program downloaded from the internet.
